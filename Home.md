@@ -1,1 +1,1 @@
-Welcome to the requirements wiki!
+Welcome to the usecases wiki!
