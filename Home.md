@@ -21,13 +21,8 @@ Please enter/edit use cases below. Each new use case should have the following i
 
 Please follow the format of Use Case 1 when entering new use cases. **If you edit someone else's use case**, please inform them so they are aware of the change.
 
-### Use Case 1. Standard data product capture  
-([brian](https://github.com/brianthomas), [tim](https://github.com/timj))
+* [[Use Case 1]]: Standard data product capture
  
-Any user of the data format can put "standard" astronomical data within it. These data products are easily recognized as their type of data product. Standard data products include multi-dimentional images, tables and spectra.
+* [[Use Case 2]] Data format serialization as file
 
-### Use Case 2. Data format serialization as file
-([brian](https://github.com/brianthomas))
-
-Any user of the data format can serialize their astronomical data to disk as a file.
 
