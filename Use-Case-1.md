@@ -1,4 +1,4 @@
-# Use Case 1. Standard data product capture  
+# Standard data product capture  
 
 ([brian](https://github.com/brianthomas), [timj](https://github.com/timj))
  
