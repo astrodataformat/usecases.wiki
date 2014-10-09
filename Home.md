@@ -1,4 +1,6 @@
-# Welcome to the astrodataformat paper wiki.
+# Astronomical Data Format Wiki
+
+Welcome to the astrodataformat paper wiki.
 
 This wiki is for collecting astronomical data format use cases. Astronomical use cases are defined as any plausible use case which involves astronomical or related information being utilized/held within a data format.
 
