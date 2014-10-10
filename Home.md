@@ -12,14 +12,16 @@ Thank you for your contributions!
 
 ### Instructions
 
-Please enter/edit use cases below. Each new use case should have the following information:
+**To enter a new use case**, first click "New Page" and add in the following information:
 
-1. **Serial number** choosing the next available integer value
-2. **Short title** to describe the use case
-3. **Attribution** to indicate one or more "owners" of the use case who can be asked about its contents
-4. **Description** of the use case in one or more sentences
+1. **Short title** which should be "Use Case #" where # is the next available integer value.
+2. **Attribution** at the top of the description to indicate one or more "owners" of the use case who can be asked about its contents.
+3. **Description** of the use case in one or more sentences.
 
-Please follow the format of Use Case 1 when entering new use cases. **If you edit someone else's use case**, please inform them so they are aware of the change.
+Then add the use case to this page at the bottom of the list.
+Please follow the format of Use Case 1 when entering new use cases. 
+
+**If you edit someone else's use case** please inform them so they are aware of the change.
 
 * [[Use Case 1]]: Standard data product capture
  
