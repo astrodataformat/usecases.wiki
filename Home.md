@@ -1,4 +1,4 @@
-# Astronomical Data Format Wiki
+# Astronomical Data Format Use Case Wiki
 
 Welcome to the astrodataformat paper wiki.
 
