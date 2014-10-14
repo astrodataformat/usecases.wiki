@@ -30,3 +30,5 @@ Please follow the format of Use Case 1 when entering new use cases.
 * [[Use Case 3]]: Data format as an adapter/wrapper
 
 * [[Use Case 4]]: Machine understanding of data format
+
+* [[Use Case 5]]: 
