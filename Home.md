@@ -19,12 +19,12 @@ Thank you for your contributions!
 3. **Description** of the use case in one or more sentences.
 
 Then add the use case to this page at the bottom of the list.
-Please follow the format of Use Case 1 when entering new use cases. 
+Please follow the format of Use Case 1 when entering new use cases.
 
 **If you edit someone else's use case** please inform them so they are aware of the change.
 
 * [[Use Case 1]]: Standard data product capture
- 
+
 * [[Use Case 2]]: Data format serialization as file
 
 * [[Use Case 3]]: Data format as an adapter/wrapper
