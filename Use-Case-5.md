@@ -6,3 +6,5 @@ The user should be able to export the data format to other formats commonly used
 _Comments_
 
 * I think this could also be expanded to mean the converse: that we have to hold at least the information that is contained in FITS file in the new data format ([brian](https://github.com/brianthomas)). This is also critical for migration. Or perhaps this a separate use case?
+
+* I (@timj) don't think this is a use case at all. The above is expressed as a requirement. There are two approaches here: migrate common astronomy tools to support the format natively and, secondly, provide an application (much like Starlink CONVERT) to allow import and export from/to FITS. As @brianthomas says, the requirement on the format itself is that all data currently contained in a FITS file can be represented in the new format (the converse does not have to be true although it does lead to pain and suffering for the people that haven't migrated to the new format yet). Everything else is an implementation detail.
