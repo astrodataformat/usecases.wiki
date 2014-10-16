@@ -1,4 +1,4 @@
-# machine understanding of data format
+# Machine understanding of data format
 
 ([brian](https://github.com/brianthomas))
 
