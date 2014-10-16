@@ -21,7 +21,7 @@ Thank you for your contributions!
 Then add the use case to this page at the bottom of the list.
 Please follow the format of Use Case 1 when entering new use cases.
 
-**If you edit someone else's use case** please inform them so they are aware of the change.
+**If you want to edit or comment on someone else's use case** please open an issue with the title "Use Case #: <topic>" and include the author so they are notified. This will also allow us to capture discussion about the change.
 
 * [[Use Case 1]]: Standard data product capture
 
