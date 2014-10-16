@@ -14,3 +14,5 @@ _Comments_
 * Ok, but use cases have to be written as use cases. Requirements derive from use cases. Anything of the form "XXX should/shall happen" is a requirement. I wasn't objecting to the requirement that we provide format conversion facilities. The use case is something along the lines of Astronomer X wants to use common tools such as DS9 to display the data and IDL to analyze it. (@timj)
 
 * PS I (@timj) am starting to wonder if discussions on use cases should be in Github Issues referencing the particular Use Case. That would make things much easier to track and include notifications.
+
+* Yes, I have to agree, notifications are important. I've been trolling this issue "manually" and I can tell already this won't 'scale'. Lets talk about it. (@brianthomas)
