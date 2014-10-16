@@ -32,3 +32,5 @@ Please follow the format of Use Case 1 when entering new use cases.
 * [[Use Case 4]]: Machine understanding of data format
 
 * [[Use Case 5]]: Export to other common formats
+
+* [[Use Case 6]]: Data format as generator of data
