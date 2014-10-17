@@ -6,3 +6,5 @@ For any code which receives and uses a great deal of data from sources which may
 
 Robust handling of the data stream amounts to a need for "machine understanding".  Understanding means being able to know what kind of data is being held (data models) and whether the instance is "valid". Validity may be construed to mean whether the instance is "complete" (all mandatory fields populated), is "syntactically valid" (all populated fields have the right data types) and is "semantically valid" (all of the data models declared by the instance are complete).
 
+Furthermore, awareness of data models includes the ability to "know" that some models are "unknown"/not usable by the software. This could be whole data models which are unknown as well as having "unknown" structures in known models. In either case, this functionality allows software to adequately analyze the data recieved and to "know" how to proceed with processing.
+
