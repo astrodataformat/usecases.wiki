@@ -41,4 +41,4 @@ Please follow the format of Use Case 1 when entering new use cases.
 
 * [[Use Case 9]]: Multi-extension data types
 
-* [[Use Case 10]]: Support to access a subset of data
+* [[Use Case 10]]: Support access to a subset of data
