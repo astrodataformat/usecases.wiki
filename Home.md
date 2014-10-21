@@ -38,3 +38,5 @@ Please follow the format of Use Case 1 when entering new use cases.
 * [[Use Case 7]]: Filters for compression algorithms
 
 * [[Use Case 8]]: Language support
+
+* [[Use Case 9]]: Multi-extension data types
