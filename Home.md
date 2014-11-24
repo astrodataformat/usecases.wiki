@@ -44,3 +44,5 @@ Please follow the format of Use Case 1 when entering new use cases.
 * [[Use Case 10]]: Support access to a subset of data
 
 * [[Use Case 11]]: Making use of archived data
+
+* [[Use Case 12]]: Making use of in-memory data within reduction pipelines
