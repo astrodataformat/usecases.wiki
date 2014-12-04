@@ -1,4 +1,6 @@
-Brian Thomas
+# Basic access to serializations of the data format 
+
+([brian](https://github.com/brianthomas))
 
 A user of the data wants to be able to read a serialized instance of the data format 
 without resorting to special API/tools. They utilize commonly available tools that 
