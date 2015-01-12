@@ -48,3 +48,7 @@ Please follow the format of Use Case 1 when entering new use cases.
 * [[Use Case 12]]: Making use of in-memory data within reduction pipelines
 
 * [[Use Case 13]]: Basic access to serializations of data format
+
+* [[Use Case 14]]: Representing Structured Metadata and Data
+
+* [[Use Case 15]]: Standard In-data References
