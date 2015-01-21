@@ -52,3 +52,5 @@ Please follow the format of Use Case 1 when entering new use cases.
 * [[Use Case 14]]: Representing Structured Metadata and Data
 
 * [[Use Case 15]]: Standard In-data References
+
+* [[Use Case 16]]: Time-Ordered Data
