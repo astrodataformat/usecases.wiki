@@ -7,4 +7,5 @@ appending new measurements to a chunked storage layout. This can be achieved
 in HDF5 using hyperslab selection elements.
 
 The ability to select part of a dataset is also important for implementing 
-parallel I/O operations by accessing the data with independent processes.
+parallel I/O operations by accessing the data with independent processes
+as described in [[Use Case 17]].
