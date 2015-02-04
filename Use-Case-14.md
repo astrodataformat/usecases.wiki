@@ -18,7 +18,7 @@ Some examples:
 plus possibly errors, a zero point (with an error of its own, a type), 
 all kinds of provenance-related
 information (waveband, aperture...), etc. 
-(see http://ivoa.net/documents/PHOTDM/index.html for
+(see the ([IVOA Photometry DM](http://ivoa.net/documents/PHOTDM/index.html)) for
 an attempt to capture some of this); note that, for instance, multiple
 sets of errors (e.g., estimated in various ways) are conceivable.</dd>
 
@@ -42,19 +42,19 @@ Each of these is an object having a position, its derivative, the associated
 errors, mean epoch, coordinate system metadata (reference system, reference
 position, epoch).  Some pieces of information (e.g., the mean epoch) might 
 be shared between instances).  In case you're wondering: 
-[Here's a non-contrived table](http://dc.zah.uni-heidelberg.de/tableinfo/arihip.main) 
+([Here's a non-contrived table](http://dc.zah.uni-heidelberg.de/tableinfo/arihip.main))
 that contains such things.</dd>
 
 <dt>Provenance</dt>
 <dd>Provenance talks about how a piece of data was produced.  There's  
-[W3C work](http://www.w3.org/TR/prov-overview/) on this.  For what's at 
+([W3C work on this](http://www.w3.org/TR/prov-overview/)).  For what's at 
 hand, the most important piece is the activitiy (for instance, stacking).  This
 has parameters (for instance, the input images).  So, to represent the
 provenance of a stacked image, we need to represent a sequence of activities,
 each of which contains a sequence of parameters, each of which is a compound of
 (something like) name, role, value, format (plus, for things that are not
 images things like unit, semantic tags, etc.).  See also the 
-[IVOA Simulation DM]((http://ivoa.net/documents/SimDM/20120503/index.html), 
+([IVOA Simulation DM](http://ivoa.net/documents/SimDM/20120503/index.html)), 
 which contains similar modelling, except they add something like prototypes so
 the actual parameter type can be simpler.</dd>
 
@@ -62,7 +62,7 @@ the actual parameter type can be simpler.</dd>
 <dd>In particular projects integrating data from many sources profit
 from machine-readable in-data declarations of what should be referenced
 when the data is used.  In 
-[VO Resource](http://www.ivoa.net/documents/latest/VOResource.html),
+([VO Resource](http://www.ivoa.net/documents/latest/VOResource.html)),
 such references are modelled as pairs for a string and a format 
 tag (bibcode, free text, doi) in vr:Source.  In practice it turned out 
 that one source per dataset was too restrictive, so again a dataset would
